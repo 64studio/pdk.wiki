@@ -48,7 +48,7 @@ Early in PDK's life there was only one command, and it was resolve. As we gained
 
 The next document to read is:
 
-[Tracking Your Changes Over Time](TrackingChanges.md)
+[Tracking Your Changes Over Time](TrackingChanges)
 
 We've been crowing about how this thing is supposed to be "Version Control for Distributions." It's implemented and working well. 
 

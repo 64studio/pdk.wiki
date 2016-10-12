@@ -85,4 +85,4 @@ Git is a well thought out infrastructure, and lends itself to building a DVC pro
 
 If this sounds interesting to you, you can start playing with the software immediately.
 
-[How to build a GNU/Linux distro with PDK](HowTo.md)
+[How to build a GNU/Linux distro with PDK](HowTo)

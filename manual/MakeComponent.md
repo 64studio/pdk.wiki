@@ -1,4 +1,4 @@
-This document assumes that you've already installed PDK and have a workspace to work in. One way to reach that state is to follow the steps in [Workspace Setup](GettingStarted.md).
+This document assumes that you've already installed PDK and have a workspace to work in. One way to reach that state is to follow the steps in [Workspace Setup](GettingStarted).
 
 Don't miss the page about component maintenance, as it is going to be a bigger part of your world after you put together your initial components. The link is at the bottom of this page. 
 
@@ -160,6 +160,6 @@ NOTE: Don't specify abstract package references for both source and binaries in 
 
 The following document describes the real work in distribution maintenance. It's really easy to maintain components with PDK.
 
-[How to Maintain Your Component](MaintainComponent.md)
+[How to Maintain Your Component](MaintainComponent)
  
  

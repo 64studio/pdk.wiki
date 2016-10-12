@@ -86,4 +86,4 @@ We recommend that you spend a little time getting to know git, as understanding 
 
 Once you've been through that, keep in mind that the only pdk commands you must use are push and pull, to move cache files around. All the git commands for diffing, branching, merging, resetting, committing, and coordinating with others should work fine. Many of PDK's operations take place using an alternate index file, so you should be able to work unimpeded, even in tandem with pdk's commands. Keep in mind that pdk add does not invoke git add. So have fun.
 
-[How To](HowTo.md)
+[How To](HowTo)

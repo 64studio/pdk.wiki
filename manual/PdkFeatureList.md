@@ -137,5 +137,5 @@ Auditing
 
 If this sounds interesting to you, you can start playing with the software immediately.
 
-    * [Getting started with PDK](GettingStarted.md)
+    * [Getting started with PDK](GettingStarted)
  
