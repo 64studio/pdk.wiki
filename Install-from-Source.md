@@ -1,29 +1,34 @@
 PDK Install from Source
 
 
-```shell
-$ sudo apt-get install git-core python-pycurl smartpm-core python-egenix-mxtexttools genisoimage rpm make
-    
-$ sudo rm /usr/local/lib/python2.7/dist-packages/smart/ -rf
+```bash
+sudo apt-get install git-core python-pycurl python-egenix-mxtexttools genisoimage rpm make python-dev build-essential gettext libpython2.7-dev
+mkdir ~/src && cd ~/src
+```
 
-$ sudo apt-get install python-dev build-essential gettext
-$ git clone https://github.com/64studio/smart.git
-$ cd smart
-$ python setup.py build
-$ sudo python setup.py install
-$ cd ..
+Install our modified version of Smart:
 
-$ wget -O pdk_1.0.0_all.deb https://github.com/64studio/pdk/blob/master/packages/debian/jessie/pdk_1.0.0_all.deb?raw=true
-$ sudo dpkg -i pdk_1.0.0_all.deb
+```bash
+git clone https://github.com/64studio/smart.git
+cd smart
+python setup.py build
+sudo python setup.py install
+cd ..
+```
 
-$ git clone https://github.com/64studio/pdk.git
-$ cd pdk
-$ sudo rm /usr/local/lib/python2.7/dist-packages/pdk/ /usr/local/lib/python2.7/dist-packages/picax/ -rf
-$ sudo python setup.py install
+Install the latest & greatest PDK source:
+
+```bash
+git clone https://github.com/64studio/pdk.git
+cd pdk
+sudo python setup.py install
+cd ..
 ```
 
 
 
 This is useful when temporary testing changes.
 
-`sudo rm /usr/local/lib/python2.7/dist-packages/pdk/ /usr/local/lib/python2.7/dist-packages/picax/ -rf; sudo python setup.py install`
+```bash
+sudo rm /usr/local/lib/python2.7/dist-packages/pdk/ /usr/local/lib/python2.7/dist-packages/picax/ -rf; sudo python setup.py install
+```
