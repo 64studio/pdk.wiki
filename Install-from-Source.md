@@ -35,3 +35,8 @@ This is useful when temporary testing changes.
 ```bash
 sudo rm /usr/local/lib/python2.7/dist-packages/pdk/ /usr/local/lib/python2.7/dist-packages/picax/ -rf; sudo python setup.py install
 ```
+
+
+```bash
+sudo rm build/ /usr/local/lib/python2.7/dist-packages/pdk/ /usr/local/lib/python2.7/dist-packages/picax/ /usr/local/lib/python2.7/dist-packages/mediagen/ -rf; sudo python setup.py install
+```
