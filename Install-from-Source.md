@@ -40,3 +40,29 @@ sudo rm /usr/local/lib/python2.7/dist-packages/pdk/ /usr/local/lib/python2.7/dis
 ```bash
 sudo rm build/ /usr/local/lib/python2.7/dist-packages/pdk/ /usr/local/lib/python2.7/dist-packages/picax/ /usr/local/lib/python2.7/dist-packages/mediagen/ -rf; sudo python setup.py install
 ```
+
+Build Deb from source (copied from email):
+> Did you create the .dpkg file using the scripts, release-pkg.sh?
+
+No, I had forgotten about that script. It was a standard build with:
+
+`dpkg-buildpackage -S -I.git`
+
+(build the source package only, ignore the .git directory)
+
+`pbuilder-dist jessie amd64 update`
+
+(update the jessie base image in pbuilder so that it includes the latest
+packages, security updates etc.)
+
+`pbuilder-dist jessie amd64 build ../pdk_1.0.0.dsc`
+
+(build the package in a clean chroot)
+
+If you are not familiar with pbuilder, please see
+https://wiki.ubuntu.com/PbuilderHowto and
+https://wiki.debian.org/PbuilderTricks
+
+pbuilder isn't necessary when building packages for your own use, but
+it's very useful when building packages for other systems because the
+results are very reproducible. 
