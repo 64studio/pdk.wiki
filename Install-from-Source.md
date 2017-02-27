@@ -66,3 +66,10 @@ https://wiki.debian.org/PbuilderTricks
 pbuilder isn't necessary when building packages for your own use, but
 it's very useful when building packages for other systems because the
 results are very reproducible. 
+
+
+
+
+Install `devscripts` and execute `mk-build-deps` from within the source directory for the package (so it can find debian/control).
+
+It will generate a .deb file within the current working directory. Install it via `dpkg -i`, and you will get errors about failed dependencies. `apt-get -f` fixes this.
