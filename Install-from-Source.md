@@ -5,7 +5,7 @@ This has been tested on a fresh install of Debian Jessie.
 Install dependancies:
 
 ```bash
-sudo apt-get install git-core python-pycurl python-egenix-mxtexttools genisoimage rpm make python-dev build-essential gettext libpython2.7-dev
+sudo apt-get install git-core python-pycurl python-egenix-mxtexttools genisoimage rpm make python-dev build-essential gettext libpython2.7-dev python-apt
 mkdir ~/src && cd ~/src
 ```
 
